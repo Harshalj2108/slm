@@ -1,3 +1,6 @@
+########################################
+# Merged .gitignore (resolved conflict)
+########################################
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -216,3 +219,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Custom project-specific ignores (from previous commit)
+/raw_photos
+searchable_pdfs
+chroma_db
+.venv
+check_gpu.py
